@@ -1,0 +1,13 @@
+
+        # # build query vector
+        # queryVector = await embedTextWithOllama(request.question)
+
+        # # 2️⃣ Query Chroma
+        # results = queryEmbeddings(queryVector)
+        # retrievedDocs = results["documents"][0]
+
+        # # 3️⃣ Construct context
+        # context = "".join(retrievedDocs)
+
+        # # 4️⃣ Build grounded prompt
+        # prompt = constructPrompt(context, request.question)
